@@ -17,11 +17,14 @@ The API is designed to be as simple as possible, while at the same time making c
 
     # intro chapter
     c1 = epub.EpubHtml(title='Introduction', file_name='intro.xhtml')
-    c1.content=u'<h1>Introduction</h1><p>Introduction paragraph.</p>    
+    c1.content=u'<h1>Introduction</h1><p>Introduction paragraph.</p>   
+ 
     # set language just for this chapter
     c2.set_language('hr')
+
     # set properties for this file
     c2.properties.append('rendition:layout-pre-paginated rendition:orientation-landscape rendition:spread-none')
+
     # this chapter should also include this css file
     c2.add_link(href="style/default.css", rel="stylesheet", type="text/css")
 
