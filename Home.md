@@ -46,7 +46,7 @@ The API is designed to be as simple as possible, while at the same time making c
 ## Development
 
 * [Roadmap](https://github.com/aerkalov/ebooklib/wiki/Roadmap)
-* FAQ
+* [Frequently Asked Questions](https://github.com/aerkalov/ebooklib/wiki/Frequently-asked-questions)
 
 ## License
 
