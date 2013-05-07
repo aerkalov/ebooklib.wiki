@@ -13,10 +13,15 @@ The API is designed to be as simple as possible, while at the same time making c
     book.set_language('en')
 
     book.add_author('Aleksandar Erkalovic')
+    book.add_author('Danko Bananko', file_as='Gospodin Danko Bananko', role='ill', uid='coauthor')
 
     # intro chapter
-    c1 = epub.EpubHtml(title='Introduction', file_name='intro.xhtml', lang='en')
+    c1 = epub.EpubHtml(title='Introduction', file_name='intro.xhtml')
     c1.content=u'<h1>Introduction</h1><p>Introduction paragraph.</p>    
+    c2.set_language('hr')
+    c2.properties.append('rendition:layout-pre-paginated rendition:orientation-landscape rendition:spread-none')
+    c2.add_link(href="style/default.css", rel="stylesheet", type="text/css")
+
     book.add_item(c1)
 
     book.toc = (epub.Link('intro.xhtml', 'Introduction', 'intro'),
@@ -31,6 +36,10 @@ The API is designed to be as simple as possible, while at the same time making c
     style = 'BODY { color: black; }
     nav_css = epub.EpubItem(uid="style_nav", file_name="style/nav.css", media_type="text/css", content=style)
     book.add_item(nav_css)
+
+    style = '''BODY { text-align: justify;}'''
+    default_css = epub.EpubItem(uid="style_default", file_name="style/default.css", media_type="text/css", content=style)
+    book.add_item(default_css)
 
     # create spine
     book.spine = ['nav', c1]
