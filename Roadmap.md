@@ -2,7 +2,7 @@
 
 ## 0.15
 
-## 0.10
+## 0.10 (2013-05-08)
 * Write EPUB3 file
 * Read EPUB2/EPUB3
 * Basic functionality (metadata, plugins, ...)
