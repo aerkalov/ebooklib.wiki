@@ -64,7 +64,7 @@ The API is designed to be as simple as possible, while at the same time making c
 
 ## Documentation
 
-* [Sample files](https://github.com/aerkalov/ebooklib/tree/master/samples)
+* [Sample files](https://github.com/aerkalov/ebooklib/tree/master/samples) - [epub2markdown](https://github.com/aerkalov/ebooklib/tree/master/samples/04_markdown_parse)
 
 ## Development
 
