@@ -15,18 +15,22 @@ The API is designed to be as simple as possible, while at the same time making c
     book.add_author('Aleksandar Erkalovic')
     book.add_author('Danko Bananko', file_as='Gospodin Danko Bananko', role='ill', uid='coauthor')
 
+    # style for chapter
+    style = '''BODY { text-align: justify;}'''
+    default_css = epub.EpubItem(uid="style_default", file_name="style/default.css", media_type="text/css", content=style)
+
     # intro chapter
     c1 = epub.EpubHtml(title='Introduction', file_name='intro.xhtml')
     c1.content=u'<h1>Introduction</h1><p>Introduction paragraph.</p>   
  
     # set language just for this chapter
-    c2.set_language('hr')
+    c1.set_language('hr')
 
     # set properties for this file
-    c2.properties.append('rendition:layout-pre-paginated rendition:orientation-landscape rendition:spread-none')
+    c1.properties.append('rendition:layout-pre-paginated rendition:orientation-landscape rendition:spread-none')
 
     # this chapter should also include this css file
-    c2.add_link(href="style/default.css", rel="stylesheet", type="text/css")
+    c1.add_item(default_css)
 
     book.add_item(c1)
 
@@ -36,19 +40,20 @@ The API is designed to be as simple as possible, while at the same time making c
                  (c1, ))
                 )
 
-    # add navigation files
-    book.add_item(epub.EpubNcx())
-    book.add_item(epub.EpubNav())
-
     # style for navigation file
     style = 'BODY { color: black; }
     nav_css = epub.EpubItem(uid="style_nav", file_name="style/nav.css", media_type="text/css", content=style)
-    book.add_item(nav_css)
 
-    # style for chapter
-    style = '''BODY { text-align: justify;}'''
-    default_css = epub.EpubItem(uid="style_default", file_name="style/default.css", media_type="text/css", content=style)
+    # add navigation files
+    book.add_item(epub.EpubNcx())
+
+    nav = epub.EpubNav()
+    nav.add_item(nav_css)
+    book.add_item(nav)
+
+    # add css files
     book.add_item(default_css)
+    book.add_item(nav_css)
 
     # create spine
     book.spine = ['nav', c1]
