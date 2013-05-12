@@ -1,3 +1,4 @@
+<a name='why'/>
 ## Why this library?
 
 It is very simple. We needed good Python library capable of handling EPUB3 files. 
@@ -6,6 +7,7 @@ We needed something which would help us produce valid EPUB3 files with all the l
 
 We couldn't find something which could fit our needs so we decided to write something on our own.
 
+<a name='kindle'/>
 ## Does it support Kindle files?
 
 We are working on it now. It is in branch "mobi" and for now it can parse mobi format.
