@@ -3,6 +3,7 @@ EbookLib is a Python library for managing EPUB2/EPUB3 and Kindle files. It's cap
 The API is designed to be as simple as possible, while at the same time making complex things possible too. Check [sample code](https://github.com/aerkalov/ebooklib/tree/master/samples). It has support for covers, table of contents, spine, guide, metadata and etc. 
 
 ## Sample code
+```python
     from ebooklib import epub
 
     book = epub.EpubBook()
@@ -13,21 +14,27 @@ The API is designed to be as simple as possible, while at the same time making c
     book.set_language('en')
 
     book.add_author('Aleksandar Erkalovic')
-    book.add_author('Danko Bananko', file_as='Gospodin Danko Bananko', role='ill', uid='coauthor')
+    book.add_author('Danko Bananko', 
+                     file_as='Gospodin Danko Bananko', 
+                     role='ill', 
+                     uid='coauthor')
 
     # style for chapter
     style = '''BODY { text-align: justify;}'''
-    default_css = epub.EpubItem(uid="style_default", file_name="style/default.css", media_type="text/css", content=style)
+    default_css = epub.EpubItem(uid="style_default", 
+                                file_name="style/default.css", 
+                                media_type="text/css", content=style)
 
     # intro chapter
-    c1 = epub.EpubHtml(title='Introduction', file_name='intro.xhtml')
+    c1 = epub.EpubHtml(title='Introduction', 
+                       file_name='intro.xhtml')
     c1.content=u'<h1>Introduction</h1><p>Introduction paragraph.</p>   
  
     # set language just for this chapter
     c1.set_language('hr')
 
     # set properties for this file
-    c1.properties.append('rendition:layout-pre-paginated rendition:orientation-landscape rendition:spread-none')
+    c1.properties.append('rendition:layout-pre-paginated rendition:orientation-landscape')
 
     # this chapter should also include this css file
     c1.add_item(default_css)
@@ -42,7 +49,10 @@ The API is designed to be as simple as possible, while at the same time making c
 
     # style for navigation file
     style = 'BODY { color: black; }
-    nav_css = epub.EpubItem(uid="style_nav", file_name="style/nav.css", media_type="text/css", content=style)
+    nav_css = epub.EpubItem(uid="style_nav", 
+                            file_name="style/nav.css", 
+                            media_type="text/css", 
+                            content=style)
 
     # add navigation files
     book.add_item(epub.EpubNcx())
@@ -60,6 +70,7 @@ The API is designed to be as simple as possible, while at the same time making c
 
     # create epub file
     epub.write_epub('test.epub', book)
+```
 
 
 ## Documentation
