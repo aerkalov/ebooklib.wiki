@@ -8,4 +8,4 @@ We couldn't find something which could fit our needs so we decided to write some
 
 ## Does it support Kindle files?
 
-We are working on it now.
+We are working on it now. It is in branch "mobi" and for now it can parse mobi format.
