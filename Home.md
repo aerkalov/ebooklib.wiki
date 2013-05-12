@@ -59,7 +59,7 @@ The API is designed to be as simple as possible, while at the same time making c
     book.spine = ['nav', c1]
 
     # create epub file
-    epub.writeEPUB('test.epub', book, {})
+    epub.write_epub('test.epub', book, {})
 
 
 ## Documentation
