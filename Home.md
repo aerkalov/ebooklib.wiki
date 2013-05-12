@@ -1,4 +1,4 @@
-EbookLib is a Python library for managing EPUB2/EPUB3 and [Kindle](https://github.com/aerkalov/ebooklib/wiki/Frequently-asked-questions#kindle) files. It's capable of reading and writing EPUB files programmatically (Kindle support is under development).
+EbookLib is a Python library for managing EPUB2/EPUB3 and [Kindle](https://github.com/aerkalov/ebooklib/wiki/Frequently-asked-questions#wiki-kindle) files. It's capable of reading and writing EPUB files programmatically (Kindle support is under development).
 
 The API is designed to be as simple as possible, while at the same time making complex things possible too. Check [sample code](https://github.com/aerkalov/ebooklib/tree/master/samples). It has support for covers, table of contents, spine, guide, metadata and more. EbookLib works with Python 2.7 and Python 3.3.
 
