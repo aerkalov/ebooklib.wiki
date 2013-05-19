@@ -5,6 +5,7 @@ The API is designed to be as simple as possible, while at the same time making c
 ## Sample code
 ```python
 from ebooklib import epub
+from ebooklib.plugins import standard
 
 book = epub.EpubBook()
 
@@ -69,8 +70,9 @@ book.add_item(nav_css)
 # create spine
 book.spine = ['nav', c1]
 
+
 # create epub file
-epub.write_epub('test.epub', book)
+epub.write_epub('test.epub', book, {'plugins': [standard.SyntaxPlugin()]})
 ```
 
 
