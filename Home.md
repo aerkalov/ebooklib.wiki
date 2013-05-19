@@ -75,6 +75,9 @@ book.spine = ['nav', c1]
 epub.write_epub('test.epub', book, {'plugins': [standard.SyntaxPlugin()]})
 ```
 
+## Features (Current)
+
+## Features (Planned)
 
 ## Documentation
 
