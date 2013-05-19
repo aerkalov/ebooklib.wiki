@@ -1,6 +1,7 @@
 ## 0.20
 * Document everything
 * Some content can be read from static files on demand and not kept in memory
+* Proper tests
 
 ## 0.15
 * Make it work on Python 2.7/Python 3.3
