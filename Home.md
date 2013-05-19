@@ -5,6 +5,8 @@ The API is designed to be as simple as possible, while at the same time making c
 ## Features (Current)
 * Read EPUB2/EPUB3 and write into EPUB3 files
 * Sanitize content for output
+* Simple API
+* Support for plugins
 
 ## Features (Planned)
 * Full support for Kindle format (can only read for now)
