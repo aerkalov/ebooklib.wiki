@@ -81,6 +81,7 @@ epub.write_epub('test.epub', book)
 ## Development
 
 * [Roadmap](https://github.com/aerkalov/ebooklib/wiki/Roadmap)
+* [Plugins](https://github.com/aerkalov/ebooklib/wiki/Plugins)
 * [Frequently Asked Questions](https://github.com/aerkalov/ebooklib/wiki/Frequently-asked-questions)
 
 ## License
