@@ -9,7 +9,7 @@ The API is designed to be as simple as possible, while at the same time making c
 * Simple, clean and easy to use API
 * Support for plugins
 
-## Features (Planned)
+## Features ([Planned](https://github.com/aerkalov/ebooklib/wiki/Roadmap))
 * Full support for Kindle format (can only read for now)
 
 ## Sample code
