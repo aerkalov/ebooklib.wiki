@@ -6,7 +6,7 @@ The API is designed to be as simple as possible, while at the same time making c
 * Works on Python 2.7 and Python 3.3
 * Read EPUB2/EPUB3 and write into EPUB3 files
 * Sanitize content for output
-* Simple API
+* Simple, clean and easy to use API
 * Support for plugins
 
 ## Features (Planned)
