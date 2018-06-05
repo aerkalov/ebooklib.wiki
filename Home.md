@@ -1,4 +1,4 @@
-[Logo](https://www.binarni.net/htdocs/ebooklib1.gif)
+https://www.binarni.net/htdocs/ebooklib1.gif
 
 EbookLib is a Python library for managing EPUB2/EPUB3 and [Kindle](https://github.com/aerkalov/ebooklib/wiki/Frequently-asked-questions#wiki-kindle) files. It's capable of reading and writing EPUB files programmatically (Kindle support is under development).
 
