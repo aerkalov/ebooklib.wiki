@@ -11,6 +11,9 @@ The API is designed to be as simple as possible, while at the same time making c
 
 ## Features ([Planned](https://github.com/aerkalov/ebooklib/wiki/Roadmap))
 
+## Used by
+* [Booktype](https://github.com/booktype/Booktype/)
+
 ## Sample code
 ```python
 from ebooklib import epub
