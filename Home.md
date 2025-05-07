@@ -4,13 +4,8 @@ EbookLib is a Python library for managing EPUB2/EPUB3 files. It's capable of rea
 
 Please check our official documentation - http://ebooklib.readthedocs.io/.
 
-* [Planned Features](https://github.com/aerkalov/ebooklib/wiki/Roadmap
-
-## Used by
-* [Booktype](https://github.com/booktype/Booktype/)
-
 ## Development
-
+* [Contributing](https://github.com/aerkalov/ebooklib/wiki/Contributing)
 * [Roadmap](https://github.com/aerkalov/ebooklib/wiki/Roadmap)
 * [Plugins](https://github.com/aerkalov/ebooklib/wiki/Plugins)
 * [Frequently Asked Questions](https://github.com/aerkalov/ebooklib/wiki/Frequently-asked-questions)
