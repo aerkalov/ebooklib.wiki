@@ -19,3 +19,5 @@ Please keep in mind that this library is actively used in many applications and 
 Comprehensive documentation is key! For any changes, especially new features, please ensure your code is well-commented and that you provide clear documentation or illustrative sample files.
 
 To further improve code quality and consistency, we are in the process of integrating automated tools such as Python linters, formatters, tests and spell checkers into our workflow. In the meantime, we request that contributors manually apply these checks before submitting their work.
+
+While our code currently works with both Python 2.x and 3.x, we are actively transitioning to focus exclusively on Python 3.x. This will enable us to fully utilize its capabilities, including type hints and other modern programming constructs.
