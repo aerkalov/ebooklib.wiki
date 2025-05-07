@@ -8,4 +8,3 @@ Please check our official documentation - http://ebooklib.readthedocs.io/. This 
 * [Contributing](https://github.com/aerkalov/ebooklib/wiki/Contributing)
 * [Roadmap](https://github.com/aerkalov/ebooklib/wiki/Roadmap)
 * [Plugins](https://github.com/aerkalov/ebooklib/wiki/Plugins)
-* [Frequently Asked Questions](https://github.com/aerkalov/ebooklib/wiki/Frequently-asked-questions)
