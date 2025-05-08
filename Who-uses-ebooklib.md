@@ -61,11 +61,11 @@ Some of the software:
 | [shamela2epub](https://github.com/yshalsager/shamela2epub) | ![GitHub stars](https://badgen.net/github/stars/yshalsager/shamela2epub?style=social) | https://github.com/yshalsager/shamela2epub |
 | [Send2KindleBot](https://github.com/GabrielRF/Send2KindleBot) | ![GitHub stars](https://badgen.net/github/stars/GabrielRF/Send2KindleBot?style=social) | https://github.com/GabrielRF/Send2KindleBot |
 | [retype](https://github.com/plu5/retype) | ![GitHub stars](https://badgen.net/github/stars/plu5/retype?style=social) | https://github.com/plu5/retype |
-| [Lurnby](https://github.com/Roznoshchik/Lurnby) | ![GitHub stars](https://badgen.net/github/stars/Roznoshchik/Lurnby?style=social) | https://github.com/Roznoshchik/Lurnby |
-| [vocabsieve](https://github.com/FreeLanguageTools/vocabsieve) | ![GitHub stars](https://badgen.net/github/stars/FreeLanguageTools/vocabsieve?style=social) | https://github.com/FreeLanguageTools/vocabsieve |
-| [ao3downloader](https://github.com/nianeyna/ao3downloader) | ![GitHub stars](https://badgen.net/github/stars/nianeyna/ao3downloader?style=social) | https://github.com/nianeyna/ao3downloader |
+| [Lurnby](https://github.com/Roznoshchik/Lurnby) |  | https://github.com/Roznoshchik/Lurnby |
+| [vocabsieve](https://github.com/FreeLanguageTools/vocabsieve) |  | https://github.com/FreeLanguageTools/vocabsieve |
+| [ao3downloader](https://github.com/nianeyna/ao3downloader) |  | https://github.com/nianeyna/ao3downloader |
 | [dungeon-sheets](https://github.com/canismarko/dungeon-sheets) | ![GitHub stars](https://badgen.net/github/stars/canismarko/dungeon-sheets?style=social) | https://github.com/canismarko/dungeon-sheets |
-| [tinyPub](https://github.com/HakierGrzonzo/tinyPub) | ![GitHub stars](https://badgen.net/github/stars/HakierGrzonzo/tinyPub-sheets?style=social) | https://github.com/HakierGrzonzo/tinyPub |
+| [tinyPub](https://github.com/HakierGrzonzo/tinyPub) | ![GitHub stars](https://badgen.net/github/stars/HakierGrzonzo/tinyPub?style=social) | https://github.com/HakierGrzonzo/tinyPub |
 | [goosepaper](https://github.com/j6k4m8/goosepaper) | ![GitHub stars](https://badgen.net/github/stars/j6k4m8/goosepaper?style=social) | https://github.com/j6k4m8/goosepaper |
 | [gourment](https://github.com/thinkle/gourmet) | ![GitHub stars](https://badgen.net/github/stars/thinkle/gourmet?style=social) | https://github.com/thinkle/gourmet |
 | [librarian](https://github.com/fnp/librarian) | ![GitHub stars](https://badgen.net/github/stars/fnp/librarian?style=social) | https://github.com/fnp/librarian |
