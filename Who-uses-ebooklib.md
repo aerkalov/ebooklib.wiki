@@ -1,6 +1,6 @@
 
-* [Booktype](https://github.com/booktype/Booktype/) - https://github.com/booktype/Booktype/ ![GitHub stars](https://img.shields.io/github/stars/booktype/Booktype?style=social)
-* [marker](https://github.com/VikParuchuri/marker) - https://github.com/VikParuchuri/marker
+* [Booktype](https://github.com/booktype/Booktype/) ![GitHub stars](https://img.shields.io/github/stars/booktype/Booktype?style=social) - https://github.com/booktype/Booktype/ 
+* [marker](https://github.com/VikParuchuri/marker) ![GitHub stars](https://img.shields.io/github/stars/VikParuchuri/marker?style=social) - https://github.com/VikParuchuri/marker
 * [audiblez](https://github.com/santinic/audiblez) - https://github.com/santinic/audiblez
 * [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) - https://github.com/DrewThomasson/ebook2audiobook
 * [DocsGPT](https://github.com/arc53/DocsGPT) - https://github.com/arc53/DocsGPT
