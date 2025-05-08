@@ -6,5 +6,6 @@ Please check our official documentation - http://ebooklib.readthedocs.io/. This 
 
 ## Development
 * [Contributing](https://github.com/aerkalov/ebooklib/wiki/Contributing)
+* [Who uses ebooklib](https://github.com/aerkalov/ebooklib/wiki/Who-uses-ebooklib)
 * [Roadmap](https://github.com/aerkalov/ebooklib/wiki/Roadmap)
 * [Plugins](https://github.com/aerkalov/ebooklib/wiki/Plugins)
