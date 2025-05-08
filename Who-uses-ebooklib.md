@@ -36,6 +36,7 @@ Some of the software:
 | [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | ![GitHub stars](https://badgen.net/github/stars/DrewThomasson/ebook2audiobook?style=social) | https://github.com/DrewThomasson/ebook2audiobook |
 | [LazyLLM](https://github.com/LazyAGI/LazyLLM) | ![GitHub stars](https://badgen.net/github/stars/LazyAGI/LazyLLM?style=social) | https://github.com/LazyAGI/LazyLLM |
 | [DocsGPT](https://github.com/arc53/DocsGPT) | ![GitHub stars](https://badgen.net/github/stars/OpenBMB/ChatDev?style=social) | https://github.com/arc53/DocsGPT |
+| [lightnovel-crawler](https://github.com/dipu-bd/lightnovel-crawler) | ![GitHub stars](https://badgen.net/github/stars/dipu-bd/lightnovel-crawler?style=social) | https://github.com/dipu-bd/lightnovel-crawler | 
 | [fanqienovel-downloader](https://github.com/ying-ck/fanqienovel-downloader) | ![GitHub stars](https://badgen.net/github/stars/ying-ck/fanqienovel-downloader?style=social) | https://github.com/ying-ck/fanqienovel-downloader |
 | [exmemo](https://github.com/exmemo-ai/exmemo) | ![GitHub stars](https://badgen.net/github/stars/exmemo-ai/exmemo?style=social) | https://github.com/exmemo-ai/exmemo |
 | [tldw](https://github.com/rmusser01/tldw) | ![GitHub stars](https://badgen.net/github/stars/rmusser01/tldw?style=social) | https://github.com/rmusser01/tldw |
@@ -69,5 +70,11 @@ Some of the software:
 | [goosepaper](https://github.com/j6k4m8/goosepaper) | ![GitHub stars](https://badgen.net/github/stars/j6k4m8/goosepaper?style=social) | https://github.com/j6k4m8/goosepaper |
 | [gourment](https://github.com/thinkle/gourmet) | ![GitHub stars](https://badgen.net/github/stars/thinkle/gourmet?style=social) | https://github.com/thinkle/gourmet |
 | [librarian](https://github.com/fnp/librarian) | ![GitHub stars](https://badgen.net/github/stars/fnp/librarian?style=social) | https://github.com/fnp/librarian |
+| [jncep](https://github.com/gvellut/jncep) | ![GitHub stars](https://badgen.net/github/stars/gvellut/jncep?style=social) | https://github.com/gvellut/jncep |
+| [QualCoder](https://github.com/ccbogel/QualCoder) | ![GitHub stars](https://badgen.net/github/stars/ccbogel/QualCoder?style=social) | https://github.com/ccbogel/QualCoder |
+| [commonvoice-fr](https://github.com/common-voice/commonvoice-fr) | ![GitHub stars](https://badgen.net/github/stars/common-voice/commonvoice-fr?style=social) | https://github.com/common-voice/commonvoice-fr |
+| [mongolian-bert](https://github.com/tugstugi/mongolian-bert) | ![GitHub stars](https://badgen.net/github/stars/tugstugi/mongolian-bert?style=social) | https://github.com/tugstugi/mongolian-bert |
+| [indigo](https://github.com/laws-africa/indigo) | ![GitHub stars](https://badgen.net/github/stars/laws-africa/indigo?style=social) | https://github.com/laws-africa/indigo |
+
 
 
