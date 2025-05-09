@@ -1,6 +1,6 @@
 Some of the Software (sorted by name)
 
-| Software | Stars | Link |
+| Project | Stars | Link |
 |----------|-------|------|
 | [7mao-novel-downloader](https://github.com/shing-yu/7mao-novel-downloader) | ![GitHub stars](https://badgen.net/github/stars/shing-yu/7mao-novel-downloader?style=social) | https://github.com/shing-yu/7mao-novel-downloader |
 | [abogen](https://github.com/denizsafak/abogen) | ![GitHub stars](https://badgen.net/github/stars/denizsafak/abogen?style=social) | https://github.com/denizsafak/abogen |
