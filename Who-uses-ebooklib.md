@@ -1,4 +1,4 @@
-Some of the Software (sorted by name)
+Some of the Projects (sorted by name)
 
 | Project | Stars | Link |
 |----------|-------|------|
