@@ -19,7 +19,6 @@ Some of the Projects (sorted by name)
 | [commonvoice-fr](https://github.com/common-voice/commonvoice-fr) | ![GitHub stars](https://badgen.net/github/stars/common-voice/commonvoice-fr?style=social) | https://github.com/common-voice/commonvoice-fr |
 | [Docs2KG](https://github.com/AI4WA/Docs2KG) | ![GitHub stars](https://badgen.net/github/stars/AI4WA/Docs2KG?style=social) | https://github.com/AI4WA/Docs2KG |
 | [DocsGPT](https://github.com/arc53/DocsGPT) | ![GitHub stars](https://badgen.net/github/stars/arc53/DocsGPT?style=social) | https://github.com/arc53/DocsGPT |
-| [DocsGPT](https://github.com/arc53/DocsGPT) | ![GitHub stars](https://badgen.net/github/stars/OpenBMB/ChatDev?style=social) | https://github.com/arc53/DocsGPT |
 | [dungeon-sheets](https://github.com/canismarko/dungeon-sheets) | ![GitHub stars](https://badgen.net/github/stars/canismarko/dungeon-sheets?style=social) | https://github.com/canismarko/dungeon-sheets |
 | [e2m](https://github.com/wisupai/e2m) | ![GitHub stars](https://badgen.net/github/stars/wisupai/e2m?style=social) | https://github.com/wisupai/e2m |
 | [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | ![GitHub stars](https://badgen.net/github/stars/DrewThomasson/ebook2audiobook?style=social) | https://github.com/DrewThomasson/ebook2audiobook |
