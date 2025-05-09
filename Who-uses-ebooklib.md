@@ -23,7 +23,6 @@ Some of the Software (sorted by name)
 | [dungeon-sheets](https://github.com/canismarko/dungeon-sheets) | ![GitHub stars](https://badgen.net/github/stars/canismarko/dungeon-sheets?style=social) | https://github.com/canismarko/dungeon-sheets |
 | [e2m](https://github.com/wisupai/e2m) | ![GitHub stars](https://badgen.net/github/stars/wisupai/e2m?style=social) | https://github.com/wisupai/e2m |
 | [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | ![GitHub stars](https://badgen.net/github/stars/DrewThomasson/ebook2audiobook?style=social) | https://github.com/DrewThomasson/ebook2audiobook |
-| [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | ![GitHub stars](https://badgen.net/github/stars/DrewThomasson/ebook2audiobook?style=social) | https://github.com/DrewThomasson/ebook2audiobook |
 | [ebook-GPT-translator](https://github.com/jesselau76/ebook-GPT-translator) | ![GitHub stars](https://badgen.net/github/stars/jesselau76/ebook-GPT-translator?style=social) | https://github.com/jesselau76/ebook-GPT-translator |
 | [ebook-mcp](https://github.com/onebirdrocks/ebook-mcp) | ![GitHub stars](https://badgen.net/github/stars/onebirdrocks/ebook-mcp?style=social) | https://github.com/onebirdrocks/ebook-mcp |
 | [eBook_to_Audiobook_with_F5-TTS](https://github.com/quantumlump/eBook_to_Audiobook_with_F5-TTS) |  | https://github.com/quantumlump/eBook_to_Audiobook_with_F5-TTS |
